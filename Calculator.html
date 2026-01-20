@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Css Grid Practice</title>
+
+  <link rel="stylesheet" href="Calculator.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gray-200 grid place-items-center">
+
+  <!-- Calculator Container -->
+  <div class="frame bg-gray-900 p-4 rounded-xl w-[430px]">
+
+    <!-- Display -->
+    <div class="display h-[100px]">
+      <p class="p-2 calc-display"></p>
+    </div>
+
+    <!-- Buttons Container -->
+    <div class="button-container buttons grid grid-cols-4 gap-3 pt-[10px]">
+
+      <!-- for first row buttons  -->
+      <button class="btn clear bg-orange-600" onclick="clearDisplay()">AC</button>
+      <button class="btn button undo bg-orange-600">DEL</button>
+      <button class="btn button percent bg-orange-600">%</button>
+      <button class="btn button divide bg-orange-600">&#247;</button>
+
+      <!-- for second row buttons -->
+      <button class="btn button box1 bg-amber-400">1</button>
+      <button class="btn button box2 bg-amber-400">2</button>
+      <button class="btn button box3 bg-amber-400">3</button>
+      <button class="btn button multiply bg-orange-600">&#215;</button>
+
+      <!-- for third row buttons -->
+      <button class="btn button box4 bg-amber-400">4</button>
+      <button class="btn button box5 bg-amber-400">5</button>
+      <button class="btn button box6 bg-amber-400">6</button>
+      <button class="btn button minus bg-orange-600">&#8722;</button>
+
+      <!-- for fourth row buttons -->
+      <button class="btn button box7 bg-amber-400">7</button>
+      <button class="btn button box8 bg-amber-400">8</button>
+      <button class="btn button box9 bg-amber-400">9</button>
+      <button class="btn button plus bg-orange-600">&plus;</button>
+
+      <!-- for fifth row buttons -->
+      <button class="btn button power bg-orange-600">&#94;</button>
+      <button class="btn button zero bg-orange-600">0</button>
+      <button class="btn button decimal bg-orange-600">&sdot;</button>
+      <button class="btn equals bg-orange-400" onclick="calculate()">&equals;</button>
+
+    </div>
+  </div>
+
+  <script src="Calculator.js"></script>
+</body>
+</html>
